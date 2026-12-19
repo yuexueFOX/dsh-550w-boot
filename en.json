@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "550W // MOSS boot animation",
+    "description": "Plays the 15-second 550W // MOSS cinematic boot animation full-frame automatically when DeepSeek Harness starts. Customize the operator name, upload a 15-second boot music file, toggle the animation on or off, pick a playback speed, default mute, closing tagline and the finale planetary-engine telemetry values from the settings page, which also has a preview button. Esc to skip, R to replay, M to mute; the overlay closes itself. The play_550w_boot tool replays it on demand. It never launches or switches to another program.",
+    "detail": "docs/DETAIL.md"
+  }
+}

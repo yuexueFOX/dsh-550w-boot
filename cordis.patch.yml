@@ -1,0 +1,8 @@
+# Bundle patch for dsh-550w-boot.
+#
+# 这一行把 Host 半侧挂进当前 profile 的配置树；Web 半侧由 package.json 的
+# dsh.client 声明，宿主按声明自动组装，这里不用写。
+# 没有这个文件的包装上也不生效（loader 会警告 "declares no dsh.bundle"）。
+- insert:
+    - id: dsh-550w-boot
+      name: dsh-550w-boot

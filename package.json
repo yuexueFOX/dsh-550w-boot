@@ -1,0 +1,45 @@
+{
+  "name": "dsh-550w-boot",
+  "version": "1.1.0",
+  "description": "DSH 开机动画：启动 DeepSeek Harness 时自动铺满窗口播放 15 秒 550W // MOSS 电影级片头。可自定义操作员名字、上传 15 秒开机音乐、开/关开关、播放倍数、默认静音、终幕标语与终幕行星发动机遥测参数，设置页带预览按钮；Esc 跳过、R 重播、M 静音，播完自动收起；代理可用 play_550w_boot 工具随时重播。不启动任何外部程序。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "assets",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "engines": {
+      "dsh": ">=0.2.0-rc.1"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}
